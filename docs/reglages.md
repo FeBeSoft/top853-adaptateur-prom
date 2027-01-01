@@ -1,3 +1,5 @@
+**Français** | [English](settings.en.md)
+
 # Réglages des interrupteurs
 
 Carte v1-01R0. Chaque ligne donne les positions à mettre sur ON ; toutes les autres restent sur OFF. Les 22 réglages ont été vérifiés par calcul sur les liaisons du circuit imprimé. La carte est en fabrication et rien n'a encore été mesuré.

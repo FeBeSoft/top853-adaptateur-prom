@@ -1,3 +1,5 @@
+**Français** | [English](README.en.md)
+
 # Adaptateur PROM bipolaires et EPROM anciennes pour TOP853
 
 <p align="center">
@@ -7,8 +9,6 @@
 > **Carte v1-01R0 en fabrication, pas encore testée.** Les réglages ont été vérifiés par calcul sur les liaisons du circuit imprimé. Aucune puce n'a encore été lue avec cette carte.
 
 Le programmateur TOP853 ne sait pas lire les vieilles PROM bipolaires ni des EPROM comme la 2708. Cet adaptateur se pose dessus et présente la puce comme une 2764. Cinq blocs de DIP switches aiguillent les broches selon le modèle. Il sert uniquement à lire, jamais à programmer.
-
-*Read-only adapter that lets a TOP853 programmer read 22 old bipolar PROMs and EPROMs as if they were a 2764. Five DIP switch blocks route the pins. Board v1-01R0 is being manufactured and has not been tested yet. Documentation is in French.*
 
 ## Circuits prévus
 
@@ -67,6 +67,8 @@ Les références utilisées pour le prototype sont dans [docs/liste-composants.c
 - `docs/` : schéma PDF, réglages, liste des composants, rapport et page interactive
 
 Le fichier projet Altium a été allégé de ses liens vers des bibliothèques personnelles. Les composants restent présents dans le schéma et le circuit imprimé.
+
+La carte peut aussi être [commandée depuis sa fiche PCBWay](https://www.pcbway.com/project/shareproject/%5BIN_TESTING%5D_TOP853_PROM_and_vintage_EPROM_adapter_6f4afd60.html). Elle est encore en test : la commander maintenant se fait à vos risques.
 
 ## Licence et remerciements
 
