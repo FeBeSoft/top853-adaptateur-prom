@@ -116,6 +116,21 @@ code{background:var(--chip)}
 @media (max-width:480px){.brand small{display:none}}
 @media screen and (min-width:1021px){.plan>div:first-child{top:78px}}
 @media print{header,.som,.tete .act{display:none!important}.tete{padding:0 0 6px}.tete h1 em{background:none;color:var(--accent-text)}.pub{padding:8px 0}}
+
+#plein{margin-left:auto}
+.fige{overflow:hidden}
+#carte.plein{position:fixed;inset:0;z-index:50;margin:0;border:0;border-radius:0;padding:14px 20px;width:100%;height:100%;overflow:auto}
+.plein h2{display:none}.plein #zif svg{max-width:none}
+@media screen and (min-width:1021px){
+#carte.plein{display:flex;flex-direction:column;overflow:hidden}
+.plein .faits{margin-bottom:8px}.plein .etat{flex:none;height:4.9em;overflow:auto;margin-bottom:12px;padding:8px 14px}
+.plein .plan{flex:1;min-height:0;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:stretch}
+.plein .plan>div:first-child{position:static;display:flex;flex-direction:column;min-height:0}
+.plein #zif{flex:1;min-height:0}.plein #zif svg{width:100%;height:100%}
+.plein .leg{justify-content:center}
+.plein .plan>div:last-child{min-height:0;overflow:auto}
+.plein .plan>div:last-child>p{display:none}
+}
 </style>
 </head>
 <body>
@@ -129,6 +144,7 @@ code{background:var(--chip)}
 <div><label for="ci">Circuit à lire</label><select id="ci"></select></div>
 <button class="bt" id="bon">Remettre les bons réglages</button>
 <button class="bt clair" id="zero">Tout sur OFF</button>
+<button class="bt clair" id="plein" aria-pressed="false">Plein écran</button>
 </div>
 <dl class="faits" id="faits"></dl>
 <div id="etat" class="etat ok" role="status"></div>
@@ -356,5 +372,18 @@ $('#enr').onclick=()=>{const u=URL.createObjectURL(new Blob([res]));const a=el('
 $('#fixes').innerHTML='<table><tr><th>Signal</th><th>Contacts du ZIF-40</th></tr>'+Object.entries(Object.entries(FX).reduce((a,[z,n])=>((a[n]??=[]).push(z),a),{})).sort((a,b)=>{const k=n=>({'VCC':0,'GND':1}[n]??(n[0]=='A'?10:40)+ +n.slice(1));return k(a[0])-k(b[0])}).map(([n,z])=>`<tr><td><span class="p c${cou(n)}">${lib(n)}</span></td><td>${z.join(', ')}</td></tr>`).join('')+'</table>';
 $('#commutes').innerHTML='<table><tr><th>Contact</th><th>Interrupteurs</th></tr>'+GR.map(z=>`<tr><td>${z}</td><td>${SW.filter(s=>s.z==z).map(s=>`SW${id(s)} = ${lib(s.net)}`).join(', ')}</td></tr>`).join('')+'</table>';
 choisir('82S123');
+const PL=$('#carte'),plan=$('.plan'),agrandi=()=>PL.classList.contains('plein');
+function ajuster(){const b=$('#blocs'),d=b.parentElement;b.style.zoom='';
+ if(!agrandi()||innerWidth<1021)return;
+ const L=d.clientWidth-4,H=d.clientHeight-b.previousElementSibling.previousElementSibling.offsetHeight-14,q=b.firstElementChild,l=q.offsetWidth+16,h=q.offsetHeight+16;let z=1;
+ for(const n of[1,2,3])z=Math.max(z,Math.min(L/(n*l),H/(Math.ceil(5/n)*h)));
+ b.style.zoom=Math.min(z,2.2)}
+function plein(v){PL.classList.toggle('plein',v);document.documentElement.classList.toggle('fige',v);
+ const b=$('#plein');b.textContent=v?'Quitter le plein écran':'Plein écran';b.setAttribute('aria-pressed',v);ajuster()}
+$('#plein').onclick=()=>{if(agrandi()){if(document.fullscreenElement)document.exitFullscreen();plein(false);PL.scrollIntoView()}
+ else{plein(true);PL.requestFullscreen?.().catch(()=>{})}};
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&agrandi()){plein(false);PL.scrollIntoView()}});
+addEventListener('keydown',e=>{if(e.key=='Escape'&&agrandi()&&!document.fullscreenElement)plein(false)});
+new ResizeObserver(ajuster).observe(plan);
 </script>
 </body></html>
