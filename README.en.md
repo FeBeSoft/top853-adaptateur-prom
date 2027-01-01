@@ -36,7 +36,7 @@ The switch positions are in [docs/settings.en.md](docs/settings.en.md). Three do
 
 100 x 75 mm, two layers, through-hole parts. The archive to send to the board house is in [gerber](gerber/). It holds the Gerber and drill files of the version sent to production on 1 January 2027.
 
-The exact parts used for the prototype are in [docs/liste-composants.csv](docs/liste-composants.csv) (in French).
+The exact parts used for the prototype are in [docs/parts-list.en.csv](docs/parts-list.en.csv), also available as an [ODS spreadsheet](docs/parts-list.en.ods).
 
 | Ref. | Qty | Part |
 |---|---|---|

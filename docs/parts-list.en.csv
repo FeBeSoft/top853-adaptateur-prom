@@ -1,0 +1,26 @@
+﻿Reference;Quantity;Description;Supplier;Part number;Supplier code
+R1 to R13;13;100 Ω carbon resistor, 1/4 W;Gotronic;-;04024
+R14;1;1 Ω carbon resistor, 1/4 W;Gotronic;-;04000
+R15;1;1.2 kΩ carbon resistor, 1/4 W;Gotronic;-;04037
+R16, R17;2;1.8 kΩ carbon resistor, 1/4 W;Gotronic;-;04039
+RS1;1;Resistor network, 4 x 10 kΩ, one common pin;Gotronic;-;15886
+RS2;1;Resistor network, 5 x 10 kΩ, one common pin;AliExpress;-;-
+C9;1;470 pF multilayer ceramic capacitor;AliExpress;MLCC 471;-
+C1 to C3, C5, C11;5;100 nF polyester capacitor, 5.08 mm pitch;Gotronic;MKT LCC;04817
+C10;1;330 nF polyester capacitor, 5.08 mm pitch;Gotronic;MKT LCC;04820
+C4;1;22 µF / 16 V radial electrolytic capacitor;Gotronic;-;04922
+C6;1;10 µF / 25 V radial electrolytic capacitor;Gotronic;-;04909
+C7;1;100 µF / 16 V radial electrolytic capacitor;Gotronic;-;04935
+C8;1;470 µF / 16 V radial electrolytic capacitor;Gotronic;-;04947
+D1;1;Schottky rectifier diode, 1 A / 40 V;Gotronic;1N5819;44016
+L1;1;100 µH radial inductor;Gotronic;CH6080;15476
+F1;1;200 mA resettable fuse (Polyswitch);Gotronic;RXEF020;09751
+IC1;1;MC34063AP;AliExpress;-;-
+(IC1);1;8-pin turned-pin IC socket;Gotronic;SUP08T;08171
+IC2;1;5 V 1.5 A regulator, TO-220;Gotronic;L7805;02450
+(IC2);1;TO-220 heatsink, 9 x 19 x 9.5 mm;Gotronic;ML320;10005
+JP1, JP2;2;2.54 mm jumper cap;Gotronic;CF17;08010
+J1, J4, JP1, JP2;2;Straight male header, 1x40, 2.54 mm pitch, cut into 2 x 20 and 2 x 3 pins;Gotronic;MH100/4;08029
+J2;1;2-way PCB terminal block, 5.08 mm pitch;Gotronic;SC02/5.08;49112
+J3;1;Universal 40-pin ZIF socket;Gotronic;ZIF40;08208
+SW1 to SW5;5;8-way DIP switch;Gotronic;DS08;07227

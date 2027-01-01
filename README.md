@@ -32,7 +32,7 @@ Les positions des interrupteurs sont dans [docs/reglages.md](docs/reglages.md). 
 
 Circuit imprimé de 100 x 75 mm, deux couches, composants traversants. L'archive à envoyer au fabricant est dans [gerber](gerber/). Elle contient les fichiers Gerber et de perçage de la version mise en fabrication le 1er janvier 2027.
 
-Les références utilisées pour le prototype sont dans [docs/liste-composants.csv](docs/liste-composants.csv).
+Les références utilisées pour le prototype sont dans [docs/liste-composants.csv](docs/liste-composants.csv), ou au [format tableur ODS](docs/liste-composants.ods).
 
 | Repère | Qté | Composant |
 |---|---|---|
