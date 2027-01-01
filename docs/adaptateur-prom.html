@@ -118,6 +118,7 @@ code{background:var(--chip)}
 @media print{header,.som,.tete .act{display:none!important}.tete{padding:0 0 6px}.tete h1 em{background:none;color:var(--accent-text)}.pub{padding:8px 0}}
 
 #plein{margin-left:auto}
+.barre>div{max-width:100%}.nav{display:flex;gap:6px}.nav select{flex:1;min-width:0;width:270px}.nav .bt{padding:8px 13px}
 .ong{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid var(--line);margin-bottom:12px}
 .ong button{font:inherit;font-weight:600;color:var(--weak);background:none;border:0;border-bottom:3px solid transparent;padding:8px 14px;cursor:pointer;border-radius:8px 8px 0 0}
 .ong button:hover{color:var(--text);background:var(--chip)}
@@ -148,7 +149,7 @@ code{background:var(--chip)}
 <section id="carte">
 <h2>Choisir un circuit</h2>
 <div class="barre">
-<div><label for="ci">Circuit à lire</label><select id="ci"></select></div>
+<div><label for="ci">Circuit à lire</label><div class="nav"><button class="bt clair" id="prec" aria-label="Circuit précédent" title="Circuit précédent">◀</button><select id="ci"></select><button class="bt clair" id="suiv" aria-label="Circuit suivant" title="Circuit suivant">▶</button></div></div>
 <button class="bt" id="bon">Remettre les bons réglages</button>
 <button class="bt clair" id="zero">Tout sur OFF</button>
 <button class="bt clair" id="plein" aria-pressed="false">Plein écran</button>
@@ -402,6 +403,8 @@ OG.forEach((o,i)=>{o.onclick=()=>onglet(i);o.onkeydown=e=>{if(e.key=='ArrowRight
 function plein(v){PL.classList.toggle('plein',v);document.documentElement.classList.toggle('fige',v);
  const b=$('#plein');b.textContent=v?'Quitter le plein écran':'Plein écran';b.setAttribute('aria-pressed',v);ajuster()}
 $('#ci').addEventListener('change',ajuster);
+const aller=d=>{const l=$('#ci'),n=l.options.length;l.selectedIndex=(l.selectedIndex+d+n)%n;l.dispatchEvent(new Event('change'))};
+$('#prec').onclick=()=>aller(-1);$('#suiv').onclick=()=>aller(1);
 $('#plein').onclick=()=>{if(agrandi()){if(document.fullscreenElement)document.exitFullscreen();plein(false);PL.scrollIntoView()}
  else{plein(true);PL.requestFullscreen?.().catch(()=>{})}};
 document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&agrandi()){plein(false);PL.scrollIntoView()}});
