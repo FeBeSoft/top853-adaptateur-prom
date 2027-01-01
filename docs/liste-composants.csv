@@ -1,0 +1,26 @@
+﻿Repère;Quantité;Désignation;Fournisseur;Référence;Code article
+R1 à R13;13;Résistance carbone 100 Ω / ¼ watt;Gotronic;-;4024
+R14;1;Résistance carbone 1 Ω / ¼ watt;Gotronic;-;4000
+R15;1;Résistance carbone 1,2 KΩ / ¼ watt;Gotronic;-;4037
+R16, R17;2;Résistance carbone 1,8 KΩ / ¼ watt;Gotronic;-;4039
+RS1;1;Réseau de Résistance 4x 10 KΩ + point commun;Gotronic;-;15886
+RS2;1;Réseau de Résistance 5x 10 KΩ + point commun;Aliexpress;-;-
+C9;1;Condensateur céramique multicouche 470 pF;Aliexpress;MLCC 471;-
+C1 à C3, C5, C11;5;Condensateur polyester 100 nF pas 5,08;Gotronic;MKT LCC;4817
+C10;1;Condensateur polyester 330 nF pas 5,08;Gotronic;MKT LCC;4820
+C4;1;Condensateur Chimique polarisé 22 µF / 16 V radial;Gotronic;-;4922
+C6;1;Condensateur Chimique polarisé 10 µF / 25 V radial;Gotronic;-;4909
+C7;1;Condensateur Chimique polarisé 100 µF / 16 V radial;Gotronic;-;4935
+C8;1;Condensateur Chimique polarisé 470 µF / 16 V radial;Gotronic;-;4947
+D1;1;Diode redresseuse Schottky 1 A / 40 V;Gotronic;1N5819;44016
+L1;1;Self radiale 100µH;Gotronic;CH6080;15476
+F1;1;Polyswitch 200 mA;Gotronic;RXEF020;9751
+IC1;1;MC34063AP;Aliexpress;-;-
+(IC1);1;Support tulipe 8 broches;Gotronic;SUP08T;8171
+IC2;1;Régulateur 5V 1,5A TO220;Gotronic;L7805;2450
+(IC2);1;Radiateur TO220 9 x 19 x 9,5 mm;Gotronic;ML320;10005
+JP1, JP2;2;Cavalier femelle 2,54 mm;Gotronic;CF17;8010
+J1, J4, JP1, JP2;2;Connecteur mâle droit 1x40 contacts HE14 2,54 mm, à couper en 2 x 20 et 2 x 3 broches;Gotronic;MH100/4;8029
+J2;1;Bornier 2 contacts pour CI, pas 5,08 mm;-;-;-
+J3;1;Support à insertion nulle 40 broches universel;Gotronic;ZIF40;8208
+Sw1 à Sw5;5;Dipswitch 8 voies 1 CT;Gotronic;DS08;7227

@@ -32,6 +32,8 @@ Les positions des interrupteurs sont dans [docs/reglages.md](docs/reglages.md). 
 
 Circuit imprimé de 100 x 75 mm, deux couches, composants traversants. L'archive à envoyer au fabricant est dans [gerber](gerber/). Elle contient les fichiers Gerber et de perçage de la version mise en fabrication le 1er janvier 2027.
 
+Les références utilisées pour le prototype sont dans [docs/liste-composants.csv](docs/liste-composants.csv).
+
 | Repère | Qté | Composant |
 |---|---|---|
 | R1 à R13 | 13 | 100 Ω, 1/4 W |
@@ -62,7 +64,7 @@ Circuit imprimé de 100 x 75 mm, deux couches, composants traversants. L'archive
 
 - `altium/` : schéma, circuit imprimé et projet Altium Designer
 - `gerber/` : archive de fabrication
-- `docs/` : schéma PDF, réglages, rapport et page interactive
+- `docs/` : schéma PDF, réglages, liste des composants, rapport et page interactive
 
 Le fichier projet Altium a été allégé de ses liens vers des bibliothèques personnelles. Les composants restent présents dans le schéma et le circuit imprimé.
 
