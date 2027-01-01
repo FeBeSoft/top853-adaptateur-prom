@@ -313,8 +313,9 @@ function nets(){const m={};for(const z in FX)m[z]=[FX[z]];for(const s of SW)if(o
 function dessin(m){
  const h=27,y0=44,W=560,H=y0+20*h+26,o=[];
  const T=(x,y,t,a='')=>`<text x="${x}" y="${y}" ${a}>${t}</text>`;
- o.push(`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="ZIF-40 avec le ${c.ref} en place"><rect x="118" y="6" width="324" height="${H-12}" rx="10" fill="#2c6e49"/><rect x="126" y="14" width="308" height="${H-28}" rx="6" fill="#255c3d"/>`);
- o.push(T(280,32,'ZIF-40','text-anchor="middle" fill="#d6ecdf" font-size="14" font-weight="600"'));
+ o.push(`<svg viewBox="0 -44 ${W} ${H+44}" role="img" aria-label="ZIF-40 de l’adaptateur, levier en haut à gauche, avec le ${c.ref} en place"><rect x="118" y="6" width="324" height="${H-12}" rx="10" fill="#2c6e49"/><rect x="126" y="14" width="308" height="${H-28}" rx="6" fill="#255c3d"/>`);
+ o.push('<rect x="132" y="16" width="24" height="22" rx="4" fill="#173d28" stroke="#0f2c1c"/><rect x="140" y="-22" width="8" height="54" rx="2" fill="#b9c2c9" stroke="#59636b"/><rect x="136" y="-40" width="16" height="30" rx="6" fill="#d5dbe0" stroke="#59636b"/>'+T(162,-20,'levier','fill="var(--doux)" font-size="13"'));
+ o.push(T(288,33,'ZIF-40 PROM ADAPTER','text-anchor="middle" fill="#d6ecdf" font-size="14" font-weight="600"'));
  const by={};c.pins.forEach(p=>by[p.z]=p);
  for(let r=1;r<=20;r++)for(const g of[1,0]){
   const z=g?r:41-r,y=y0+(r-1)*h,n=m[z]||[],p=by[z],x=g?134:398,mu=GR.includes(z),k=n.length>1;
